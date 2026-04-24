@@ -1,0 +1,188 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #74ebd5, #acb6e5);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centraliza tudo horizontalmente */
+}
+
+/* HEADER */
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+/* MENU CENTRALIZADO */
+nav ul {
+    display: flex;
+    justify-content: center; /* centraliza menu */
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* MAIN CENTRALIZADO */
+main {
+    padding: 20px;
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+/* SEÇÕES */
+section, article, aside {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* BOTÃO CENTRALIZADO */
+button {
+    padding: 10px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+    display: block;
+    margin: 10px auto; /* centraliza */
+}
+
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* FORM CENTRALIZADO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* ÍCONES CENTRALIZADOS */
+.icones {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icone {
+    font-size: 30px;
+    display: inline-block;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+/* HOVER */
+.icone:hover {
+    transform: scale(1.3) rotate(10deg);
+    filter: brightness(1.2);
+}
+
+/* ANIMAÇÕES */
+.telefone {
+    animation: vibrar 0.6s infinite;
+}
+
+.email {
+    animation: flutuar 2s infinite ease-in-out;
+}
+
+.sucesso {
+    animation: pulse 1.5s infinite;
+}
+
+/* KEYFRAMES */
+@keyframes vibrar {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(10deg); }
+    50% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0); }
+}
+
+@keyframes flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    body {
+        font-size: 14px;
+    }/* CENTRALIZAÇÃO GLOBAL EXTRA */
+
+/* Centraliza títulos e textos */
+h1, h2, h3, h4, p, label, small {
+    text-align: center;
+}
+
+/* Centraliza links isolados (ex: botão voltar) */
+nav a {
+    display: inline-block;
+    margin: 5px auto;
+}
+
+/* Centraliza inputs e textarea */
+input, textarea {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Centraliza fieldset */
+fieldset {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Centraliza footer */
+footer {
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+}
+
+/* Ajuste para imagens */
+img {
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+}
